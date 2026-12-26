@@ -60,6 +60,8 @@
 
 ## Apps
 
+- [ATS Mini Controller (GrzegorzZajac000)](https://atsminiradio.com/) - Browser-based controller for tuning, memory slots, screenshots, EiBi schedules, spectrum scanning and a reception logbook over USB or Bluetooth LE. Also installs the official firmware over USB and includes a demo that needs no radio. Bluetooth requires Chrome, Edge or Opera; USB also works in Firefox on computers. <img src="https://img.shields.io/badge/closed%20source-yellow" alt="Closed source" height="16"> <img src="https://img.shields.io/badge/updated-2026--12--22-green" alt="Updated 2026-12-22" height="16">
+
 ## Tools
 
 ## Websites
